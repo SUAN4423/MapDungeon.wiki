@@ -31,3 +31,12 @@ Welcome to the MapDungeon wiki!
 11. 指摘への対応が終わったら、再レビューを依頼する
 12. ~~みんな~~最低1人 から Approve を受けたら該当 issue は完了
 13. PR をマージする。
+
+## issueの記法
+- 別issueが終わるまで着手できないissueの場合は、文頭に`after #n`のように書く
+   - e.g. `after #12`
+
+## pull requestの記法
+- 対応するissueに対して、文頭に`close #n`と書く
+   - e.g. `close #12`
+   - このように記述すると、mergeしたときに自動的に当該issueをcloseしてくれる
